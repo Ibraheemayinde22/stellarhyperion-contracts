@@ -15,6 +15,8 @@ from pathlib import Path
 
 from enforce_pr_assignments import Enforcement, GitHub
 
+import utils.transport
+import utils.session
 CI_PATH = ".github/workflows/dev-ci.yml"
 SHA = re.compile(r"[0-9a-f]{40}")
 
